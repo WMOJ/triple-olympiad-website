@@ -18,10 +18,10 @@ export async function POST(request: Request) {
         let body;
         try {
             body = await request.json();
-        } catch (parseError: any) {
+        } catch (parseError: unknown) {
             console.error('JSON parse error:', parseError);
             return NextResponse.json(
-                { error: 'Invalid JSON in request body', details: parseError.message },
+                { error: 'Invalid JSON in request body', details: parseError instanceof Error ? parseError.message : String(parseError) },
                 { status: 400 }
             );
         }
@@ -144,10 +144,10 @@ export async function POST(request: Request) {
         }
 
         return NextResponse.json({ success: true, data: response.data });
-    } catch (error: any) {
+    } catch (error: unknown) {
         console.error('Error submitting to Google Sheets:', error);
         return NextResponse.json(
-            { error: 'Internal Server Error', details: error.message },
+            { error: 'Internal Server Error', details: error instanceof Error ? error.message : String(error) },
             { status: 500 }
         );
     }

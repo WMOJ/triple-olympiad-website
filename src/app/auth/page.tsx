@@ -21,7 +21,7 @@ export default function AuthPage() {
           <h1 className="text-3xl font-bold text-white">Sign in</h1>
           <p className="text-white/70 mt-4">
             Sign in to access your dashboard and manage registrations. If you
-            haven't registered yet, please use the Register button in the
+            haven&apos;t registered yet, please use the Register button in the
             navigation.
           </p>
 

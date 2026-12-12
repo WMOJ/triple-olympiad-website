@@ -15,20 +15,19 @@ export default function TimerPage() {
     const audioRef = useRef<HTMLAudioElement | null>(null);
 
     useEffect(() => {
-        let interval: NodeJS.Timeout | null = null;
-        if (isActive && timeLeft > 0) {
-            interval = setInterval(() => {
-                setTimeLeft((prev) => prev - 1);
-            }, 1000);
-        } else if (timeLeft === 0 && isActive) {
+        if (!isActive) return;
+        const tick = setTimeout(() => {
+            if (timeLeft > 1) {
+                setTimeLeft(timeLeft - 1);
+                return;
+            }
+            setTimeLeft(0);
             setIsActive(false);
             if (audioRef.current) {
                 audioRef.current.play().catch((e) => console.error("Audio play failed:", e));
             }
-        }
-        return () => {
-            if (interval) clearInterval(interval);
-        };
+        }, 1000);
+        return () => clearTimeout(tick);
     }, [isActive, timeLeft]);
 
     const handleStart = () => {
