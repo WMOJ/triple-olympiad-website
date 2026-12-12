@@ -14,35 +14,35 @@ export type Day = {
 
 export const DAYS: Day[] = [
   {
-    n: 15,
+    n: 14,
     day: 1,
     symbol: "Ma",
     short: "Math",
     long: "Mathematics",
     value: "Math",
+    weekday: "MON",
+    weekdayLong: "Monday",
+  },
+  {
+    n: 15,
+    day: 2,
+    symbol: "Ph",
+    short: "Physics",
+    long: "Physics",
+    value: "Physics",
     weekday: "TUE",
     weekdayLong: "Tuesday",
+    extra: "Practical Hackathon",
   },
   {
     n: 16,
-    day: 2,
+    day: 3,
     symbol: "Cs",
     short: "Comp Sci",
     long: "Computer Science",
     value: "Computer Science",
     weekday: "WED",
     weekdayLong: "Wednesday",
-  },
-  {
-    n: 17,
-    day: 3,
-    symbol: "Ph",
-    short: "Physics",
-    long: "Physics",
-    value: "Physics",
-    weekday: "THU",
-    weekdayLong: "Thursday",
-    extra: "Practical Hackathon",
   },
 ];
 

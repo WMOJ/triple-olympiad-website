@@ -119,7 +119,7 @@ export default function RegistrationForm({ initialSections = [] }: { initialSect
                         <dl className="mt-8 grid grid-cols-3 gap-[3px] max-w-md">
                             <div className="cell min-h-[6rem] p-3">
                                 <dt className="cell-num">When</dt>
-                                <dd className="text-[0.875rem] font-medium leading-snug">Dec 15-17, 2026</dd>
+                                <dd className="text-[0.875rem] font-medium leading-snug">Dec 14-16, 2026</dd>
                             </div>
                             <div className="cell min-h-[6rem] p-3">
                                 <dt className="cell-num">Time</dt>

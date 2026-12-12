@@ -115,7 +115,7 @@
 
   /* ===== Cover: the p-block corner of the chart, large =====
      Groups 13 to 18, periods 1 to 3. The three competition days are
-     elements 15, 16 and 17 at their real positions; everything else is a ghost. */
+     elements 14, 15 and 16 at their real positions; everything else is a ghost. */
   .pblock { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); grid-template-rows: repeat(3, 108px); gap: 3px; }
   .pblock .ghost { background: transparent; border-color: var(--line); color: var(--fg-faint); padding: 9px 11px 10px; }
   .pblock .ghost .cell-num { color: var(--fg-faint); }
@@ -276,17 +276,17 @@
     <div class="cell ghost" style="grid-row:2;grid-column:6"><span class="cell-num">10</span><span class="cell-sym">Ne</span></div>
 
     <div class="cell ghost" style="grid-row:3;grid-column:1"><span class="cell-num">13</span><span class="cell-sym">Al</span></div>
-    <div class="cell ghost" style="grid-row:3;grid-column:2"><span class="cell-num">14</span><span class="cell-sym">Si</span></div>
-    <div class="cell day" style="grid-row:3;grid-column:3"><span class="row"><span class="cell-num">15</span><span class="cell-num">TUE</span></span><span class="cell-sym">Ma</span><span class="cell-name">Mathematics</span></div>
+    <div class="cell day" style="grid-row:3;grid-column:2"><span class="row"><span class="cell-num">14</span><span class="cell-num">MON</span></span><span class="cell-sym">Ma</span><span class="cell-name">Mathematics</span></div>
+    <div class="cell day" style="grid-row:3;grid-column:3"><span class="row"><span class="cell-num">15</span><span class="cell-num">TUE</span></span><span class="cell-sym">Ph</span><span class="cell-name">Physics + Hackathon</span></div>
     <div class="cell day" style="grid-row:3;grid-column:4"><span class="row"><span class="cell-num">16</span><span class="cell-num">WED</span></span><span class="cell-sym">Cs</span><span class="cell-name">Computer Science</span></div>
-    <div class="cell day" style="grid-row:3;grid-column:5"><span class="row"><span class="cell-num">17</span><span class="cell-num">THU</span></span><span class="cell-sym">Ph</span><span class="cell-name">Physics + Hackathon</span></div>
+    <div class="cell ghost" style="grid-row:3;grid-column:5"><span class="cell-num">17</span><span class="cell-sym">Cl</span></div>
     <div class="cell ghost" style="grid-row:3;grid-column:6"><span class="cell-num">18</span><span class="cell-sym">Ar</span></div>
   </div>
 
   <dl class="facts" style="margin-top: 64px;">
     <div class="cell lit">
       <dt class="cell-num">Dates</dt>
-      <dd><div class="v data">DEC 15&ndash;17, 2026</div><div class="s">Tuesday to Thursday</div></dd>
+      <dd><div class="v data">DEC 14&ndash;16, 2026</div><div class="s">Monday to Wednesday</div></dd>
     </div>
     <div class="cell">
       <dt class="cell-num">Time</dt>
@@ -312,7 +312,7 @@
      PAGE 2: The event
      ====================================================================== -->
 <section class="page" id="event">
-  <div class="kicker"><span class="data">THE EVENT</span><span class="data">DEC 15&ndash;17, 2026</span></div>
+  <div class="kicker"><span class="data">THE EVENT</span><span class="data">DEC 14&ndash;16, 2026</span></div>
 
   <figure class="photo" style="margin-top: 20px;">
     <div class="img" style="height: 232px;"><img src="comphighlight.png" alt="Teams of students at cafeteria tables during a past Triple Olympiad"></div>
@@ -329,27 +329,27 @@
   <dl class="stats" style="margin-top: 22px;">
     <div class="cell"><dt class="cell-num">Participants</dt><dd><div class="n data">100+</div><div class="cell-name">Interested students</div></dd></div>
     <div class="cell"><dt class="cell-num">Grades</dt><dd><div class="n data">9&ndash;12</div><div class="cell-name">From across the HDSB</div></dd></div>
-    <div class="cell"><dt class="cell-num">Days</dt><dd><div class="n data">3</div><div class="cell-name">Dec 15, 16 and 17</div></dd></div>
+    <div class="cell"><dt class="cell-num">Days</dt><dd><div class="n data">3</div><div class="cell-name">Dec 14, 15 and 16</div></dd></div>
     <div class="cell lit"><dt class="cell-num">Entry</dt><dd><div class="n data">$0</div><div class="cell-name">Free for every student</div></dd></div>
   </dl>
 
   <ol class="days" style="margin-top: 22px;">
     <li>
-      <div class="cell lit"><span class="cell-num">15</span><span class="cell-sym">Ma</span><span class="cell-name">Math</span></div>
-      <p class="when data">DAY 1<b>Tuesday, Dec 15</b></p>
+      <div class="cell lit"><span class="cell-num">14</span><span class="cell-sym">Ma</span><span class="cell-name">Math</span></div>
+      <p class="when data">DAY 1<b>Monday, Dec 14</b></p>
       <h3 class="heading">Mathematics</h3>
       <p class="time data">3:00&ndash;5:30 PM</p>
     </li>
     <li>
-      <div class="cell lit"><span class="cell-num">16</span><span class="cell-sym">Cs</span><span class="cell-name">Comp Sci</span></div>
-      <p class="when data">DAY 2<b>Wednesday, Dec 16</b></p>
-      <h3 class="heading">Computer Science</h3>
+      <div class="cell lit"><span class="cell-num">15</span><span class="cell-sym">Ph</span><span class="cell-name">Physics</span></div>
+      <p class="when data">DAY 2<b>Tuesday, Dec 15</b></p>
+      <h3 class="heading">Physics <small>+ Practical Hackathon</small></h3>
       <p class="time data">3:00&ndash;5:30 PM</p>
     </li>
     <li>
-      <div class="cell lit"><span class="cell-num">17</span><span class="cell-sym">Ph</span><span class="cell-name">Physics</span></div>
-      <p class="when data">DAY 3<b>Thursday, Dec 17</b></p>
-      <h3 class="heading">Physics <small>+ Practical Hackathon</small></h3>
+      <div class="cell lit"><span class="cell-num">16</span><span class="cell-sym">Cs</span><span class="cell-name">Comp Sci</span></div>
+      <p class="when data">DAY 3<b>Wednesday, Dec 16</b></p>
+      <h3 class="heading">Computer Science</h3>
       <p class="time data">3:00&ndash;5:30 PM</p>
     </li>
   </ol>
@@ -586,7 +586,7 @@
 <section class="page" id="close">
   <div class="band">
     <h2 class="display">Let&rsquo;s work<br>together.</h2>
-    <p class="when data">DECEMBER 15 TO 17, 2026 &middot; 3:00&ndash;5:30 PM &middot; WHITE OAKS SECONDARY SCHOOL, OAKVILLE</p>
+    <p class="when data">DECEMBER 14 TO 16, 2026 &middot; 3:00&ndash;5:30 PM &middot; WHITE OAKS SECONDARY SCHOOL, OAKVILLE</p>
     <div class="cta">
       <span class="btn">Become a sponsor
         <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
@@ -594,9 +594,9 @@
       <p>Email us with the tier you have in mind, or an idea of your own.</p>
     </div>
     <div class="trio" aria-hidden="true">
-      <div class="cell"><span class="row"><span class="cell-num">15</span><span class="cell-num">TUE</span></span><span class="cell-sym">Ma</span><span class="cell-name">Mathematics</span></div>
+      <div class="cell"><span class="row"><span class="cell-num">14</span><span class="cell-num">MON</span></span><span class="cell-sym">Ma</span><span class="cell-name">Mathematics</span></div>
+      <div class="cell"><span class="row"><span class="cell-num">15</span><span class="cell-num">TUE</span></span><span class="cell-sym">Ph</span><span class="cell-name">Physics + Hackathon</span></div>
       <div class="cell"><span class="row"><span class="cell-num">16</span><span class="cell-num">WED</span></span><span class="cell-sym">Cs</span><span class="cell-name">Computer Science</span></div>
-      <div class="cell"><span class="row"><span class="cell-num">17</span><span class="cell-num">THU</span></span><span class="cell-sym">Ph</span><span class="cell-name">Physics + Hackathon</span></div>
     </div>
     <dl class="contacts">
       <div class="cell"><dt class="cell-num">Email</dt><dd class="v">wosstriolympiad@gmail.com</dd><span class="s data">ALL INQUIRIES</span></div>

@@ -57,7 +57,7 @@ export function generateConfirmationEmail(participantName: string) {
                             </tr>
                             <tr>
                                 <td style="padding: 12px 0; border-bottom: 1px solid #334155; color: #94a3b8; font-size: 14px; vertical-align: top;">Dates</td>
-                                <td style="padding: 12px 0 12px 16px; border-bottom: 1px solid #334155; color: #f8fafc; font-size: 15px; font-weight: 500;">December 15–17, 2026</td>
+                                <td style="padding: 12px 0 12px 16px; border-bottom: 1px solid #334155; color: #f8fafc; font-size: 15px; font-weight: 500;">December 14–16, 2026</td>
                             </tr>
                             <tr>
                                 <td style="padding: 12px 0; border-bottom: 1px solid #334155; color: #94a3b8; font-size: 14px; vertical-align: top;">Location</td>

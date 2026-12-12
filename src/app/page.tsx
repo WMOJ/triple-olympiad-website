@@ -42,8 +42,8 @@ export default function Home() {
                 About the Olympiad
               </h2>
               <p className="mt-5 text-fg-2 text-lg leading-relaxed prose-measure">
-                From December 15 to 17, 2026, WOSS hosts three afternoons of
-                competition in mathematics, computer science, physics and a
+                From December 14 to 16, 2026, WOSS hosts three afternoons of
+                competition in mathematics, physics, computer science and a
                 practical hackathon.
               </p>
               <dl className="mt-8 grid grid-cols-2 gap-[3px] lg:mt-auto lg:pt-8">
@@ -188,7 +188,7 @@ export default function Home() {
                 <br />
                 Entry is free.
               </h2>
-              <p className="data mt-5 text-sm">December 15 to 17, 2026, 3:00-5:30 PM</p>
+              <p className="data mt-5 text-sm">December 14 to 16, 2026, 3:00-5:30 PM</p>
             </div>
             <div className="flex flex-wrap gap-3">
               <Link

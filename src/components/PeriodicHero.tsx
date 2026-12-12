@@ -52,7 +52,7 @@ export function PeriodicHero() {
           </h1>
           <p className="mt-4 xl:mt-3 text-fg-2 text-[1.0625rem] md:text-lg leading-snug max-w-[38ch] text-pretty">
             Three free after-school competitions at White Oaks Secondary: math,
-            computer science, then physics with a practical hackathon.
+            physics with a practical hackathon, then computer science.
           </p>
           <div className="mt-6 xl:mt-5 flex flex-wrap items-center gap-3">
             <Link href={href} className="btn btn-primary">
@@ -71,7 +71,7 @@ export function PeriodicHero() {
         </div>
 
         <p className="hero-legend">
-          <span className="data text-brand-accent">15 16 17</span>{" "}
+          <span className="data text-brand-accent">14 15 16</span>{" "}
           <span>
             Each day is an element, numbered by its December date. Pick yours,
             then register.

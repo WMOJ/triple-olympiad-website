@@ -17,7 +17,7 @@ THESIS: The Olympiad is set as the classroom periodic table. Days are elements 1
 
 OWN-WORLD: Near-black green-tinted ground, 1px hairline cell grid, flat square cells (radius 0), corner numbers in Martian Mono, symbols and headlines in Archivo Expanded heavy, body in Archivo. Brand green is the "lit element" fill with near-black text; everything else is outline. No glow, no blur, no gradient text.
 
-STORY: See the table, find the three lit days, understand: three free afternoons, Dec 15 to 17, at WOSS. Pick your elements, register. Sponsors read tiers as an escalating series and email.
+STORY: See the table, find the three lit days, understand: three free afternoons, Dec 14 to 16, at WOSS. Pick your elements, register. Sponsors read tiers as an escalating series and email.
 
 FIRST VIEWPORT: Nav strip on top. Full 18-column table (periods 1-7) fills the viewport width. H1 "Triple Olympiad" sits on one line in the chart's top gap (cols 3-12), expanded, ~4.4rem to fit the gap, with a short line, Register (lit cell button) and Sponsor. A legend in row 1 (cols 13-17) explains number = December date. 15 Ma, 16 Cs, 17 Ph are lit toggle cells at their real positions; the Register CTA reflects picked days. Below 1280px the view collapses to the p-block corner.
 

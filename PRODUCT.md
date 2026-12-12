@@ -16,7 +16,7 @@ web
 
 ## Product Purpose
 
-The WOSS Triple Olympiad is a free, three-day, after-school STEM competition hosted at White Oaks Secondary School (South Campus), Oakville, from December 15 to 17, 2026. Day 1 is Mathematics, Day 2 is Computer Science, Day 3 is Physics plus a Practical Hackathon. Each day runs 3:00 PM to 5:30 PM. There are solo and team rounds, food between sessions, and prizes for the top three teams in each category. Success is students registering through `/register` and sponsors emailing wosstriolympiad@gmail.com.
+The WOSS Triple Olympiad is a free, three-day, after-school STEM competition hosted at White Oaks Secondary School (South Campus), Oakville, from December 14 to 16, 2026. Day 1 is Mathematics, Day 2 is Physics plus a Practical Hackathon, Day 3 is Computer Science. Each day runs 3:00 PM to 5:30 PM. There are solo and team rounds, food between sessions, and prizes for the top three teams in each category. Success is students registering through `/register` and sponsors emailing wosstriolympiad@gmail.com.
 
 ## Positioning
 
