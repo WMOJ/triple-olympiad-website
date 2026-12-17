@@ -3,12 +3,13 @@ import Link from "next/link";
 import { CONTACT_EMAIL } from "@/lib/olympiad";
 
 const QUICK_LINKS = [
+  { href: "/#sponsors", label: "Sponsors" },
   { href: "/#about", label: "About" },
   { href: "/#schedule", label: "Schedule" },
   { href: "/#venue", label: "Venue" },
   { href: "/#faq", label: "FAQ" },
   { href: "/#team", label: "Team" },
-  { href: "/sponsor", label: "Sponsor" },
+  { href: "/sponsor", label: "Sponsor Us" },
   { href: "/register", label: "Register" },
 ];
 

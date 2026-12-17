@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { MenuBar } from "@/components/MenuBar";
 import { PeriodicHero } from "@/components/PeriodicHero";
+import { SponsorsSection } from "@/components/SponsorsSection";
 import { TeamGrid } from "@/components/TeamGrid";
 import { FAQ } from "@/components/FAQ";
 import { Footer } from "@/components/Footer";
@@ -21,6 +22,9 @@ export default function Home() {
       <MenuBar />
       <main id="main">
         <PeriodicHero />
+
+        {/* Sponsors */}
+        <SponsorsSection />
 
         {/* About */}
         <section id="about" aria-labelledby="about-title" className="wrap mt-24 md:mt-36">

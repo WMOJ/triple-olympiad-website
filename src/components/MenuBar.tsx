@@ -5,12 +5,13 @@ import Image from "next/image";
 import Link from "next/link";
 
 const LINKS = [
+  { href: "/#sponsors", label: "Sponsors" },
   { href: "/#about", label: "About" },
   { href: "/#schedule", label: "Schedule" },
   { href: "/#venue", label: "Venue" },
   { href: "/#faq", label: "FAQ" },
   { href: "/#team", label: "Team" },
-  { href: "/sponsor", label: "Sponsor" },
+  { href: "/sponsor", label: "Sponsor Us" },
 ];
 
 export function MenuBar() {

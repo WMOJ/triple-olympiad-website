@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { MenuBar } from "@/components/MenuBar";
 import { Footer } from "@/components/Footer";
 import { CONTACT_EMAIL } from "@/lib/olympiad";
@@ -132,6 +133,45 @@ export default function SponsorPage() {
                 </li>
               ))}
             </ol>
+          </div>
+        </section>
+
+        {/* Current Sponsor */}
+        <section aria-labelledby="current-sponsors-title" className="wrap mt-20 md:mt-24">
+          <div className="border border-brand-dark border-t-2 border-t-brand bg-[#0a1a0f] p-6 md:p-8 flex flex-col gap-6 lg:flex-row lg:items-center lg:justify-between">
+            <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:gap-5 min-w-0">
+              <a
+                href="https://oakville.megamindlearning.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-block w-fit shrink-0 border border-line bg-white px-3.5 py-2 hover:border-brand-accent transition-colors"
+              >
+                <Image
+                  src="/sponsors/megamind-logo.svg"
+                  alt="Megamind Learning Centre logo"
+                  width={165}
+                  height={44}
+                  className="block h-10 w-auto"
+                />
+              </a>
+              <div className="min-w-0">
+                <h2 id="current-sponsors-title" className="heading text-xl md:text-2xl text-fg">
+                  Proudly sponsored by Megamind Learning Centre &ndash; Oakville
+                </h2>
+                <p className="mt-1.5 text-fg-2 text-[0.9375rem] max-w-[54ch]">
+                  4-student max Ontario-curriculum tutoring and IB / AP prep in Oakville.
+                </p>
+              </div>
+            </div>
+            <a
+              href="https://oakville.megamindlearning.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn btn-primary shrink-0"
+            >
+              Visit Megamind Oakville
+              <Arrow />
+            </a>
           </div>
         </section>
 
